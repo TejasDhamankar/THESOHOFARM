@@ -1,3 +1,5 @@
+export type Pair = [string, string];
+
 export const contact = {
   phone: "+91 98765 43210",
   whatsapp: "+91 98765 43210",
@@ -29,7 +31,7 @@ export const highlights = [
   "Helicopter Site Visit Available"
 ];
 
-export const overview = [
+export const overview: Pair[] = [
   ["Project Name", "The Soho Farm"],
   ["Project Size", "100 Acres"],
   ["Project Type", "Premium Agricultural Land"],
@@ -66,7 +68,7 @@ export const locationAdvantages = [
   "Easy Connectivity Through Major Road Networks"
 ];
 
-export const attractions = [
+export const attractions: Pair[] = [
   ["Alibaug Beach", "/creatives/nearby-alibaug-beach.jpg"],
   ["Kashid Beach", "/creatives/nearby-kashid-beach.jpg"],
   ["Murud Janjira Fort", "/creatives/nearby-murud-janjira.jpg"],
@@ -97,7 +99,7 @@ export const whoShouldBuy = [
   "NRI Investors"
 ];
 
-export const testimonials = [
+export const testimonials: Pair[] = [
   ["Amazing mountain views and premium infrastructure.", "Investor visitor"],
   ["Perfect destination for a future farmhouse.", "Weekend home buyer"],
   ["The view alone convinced us to invest.", "Land investor"]

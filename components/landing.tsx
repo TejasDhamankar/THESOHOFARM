@@ -1,6 +1,4 @@
-import { contact } from "@/lib/content";
-
-type Pair = [string, string];
+import { contact, type Pair } from "@/lib/content";
 
 function SectionTitle({
   eyebrow,
